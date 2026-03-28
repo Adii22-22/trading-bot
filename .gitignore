@@ -1,0 +1,21 @@
+# Credentials — NEVER commit your real keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs are intentionally committed for submission review
+# logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp

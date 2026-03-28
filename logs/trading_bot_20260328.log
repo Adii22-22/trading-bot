@@ -1,0 +1,110 @@
+2026-03-28 17:22:28 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:22:28 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:24:44 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:24:44 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 17:24:44 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774698884662, 'recvWindow': 5000}
+2026-03-28 17:24:46 | DEBUG    | client:89 | Response | status=400 | body={"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-28 17:24:46 | ERROR    | client:106 | Binance API error | code=-1021 | msg=Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 17:24:46 | ERROR    | orders:92 | Order failed | Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 17:26:08 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:26:08 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:26:40 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:26:40 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 17:26:40 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774698999834, 'recvWindow': 60000}
+2026-03-28 17:26:42 | DEBUG    | client:89 | Response | status=400 | body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-28 17:26:42 | ERROR    | client:106 | Binance API error | code=-4164 | msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 17:26:42 | ERROR    | orders:92 | Order failed | Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 17:27:18 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:27:18 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:27:42 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:27:42 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-28 17:27:42 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1774699061516, 'recvWindow': 60000}
+2026-03-28 17:27:44 | DEBUG    | client:89 | Response | status=400 | body={"code":-2019,"msg":"Margin is insufficient."}
+2026-03-28 17:27:44 | ERROR    | client:106 | Binance API error | code=-2019 | msg=Margin is insufficient.
+2026-03-28 17:27:44 | ERROR    | orders:92 | Order failed | Margin is insufficient.
+2026-03-28 17:29:34 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:29:34 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:29:51 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:29:51 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-28 17:29:51 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1774699190644, 'recvWindow': 60000}
+2026-03-28 17:29:53 | DEBUG    | client:89 | Response | status=200 | body={"orderId":13002018159,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"MhhpTtLgLTvcoljDOwYdmV","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTim
+2026-03-28 17:29:53 | INFO     | orders:83 | Order placed successfully | orderId=13002018159 | status=NEW | executedQty=0.0
+2026-03-28 17:31:13 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:31:13 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:31:51 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:31:51 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 999999.0, 'timeInForce': 'GTC'}
+2026-03-28 17:31:51 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 999999.0, 'timeInForce': 'GTC', 'timestamp': 1774699310218, 'recvWindow': 60000}
+2026-03-28 17:31:52 | DEBUG    | client:89 | Response | status=400 | body={"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-03-28 17:31:52 | ERROR    | client:106 | Binance API error | code=-1021 | msg=Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 17:31:52 | ERROR    | orders:92 | Order failed | Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 17:32:28 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:32:28 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:32:52 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:32:52 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 999999.0, 'timeInForce': 'GTC'}
+2026-03-28 17:32:52 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 999999.0, 'timeInForce': 'GTC', 'timestamp': 1774699370610, 'recvWindow': 60000}
+2026-03-28 17:32:53 | DEBUG    | client:89 | Response | status=400 | body={"code":-4002,"msg":"Price greater than max price."}
+2026-03-28 17:32:53 | ERROR    | client:106 | Binance API error | code=-4002 | msg=Price greater than max price.
+2026-03-28 17:32:53 | ERROR    | orders:92 | Order failed | Price greater than max price.
+2026-03-28 17:33:01 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:33:01 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:33:24 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:33:24 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 99999.0, 'timeInForce': 'GTC'}
+2026-03-28 17:33:24 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 99999.0, 'timeInForce': 'GTC', 'timestamp': 1774699402534, 'recvWindow': 60000}
+2026-03-28 17:33:25 | DEBUG    | client:89 | Response | status=200 | body={"orderId":13002025185,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"sI5JIwXeolgfE15blkyhpX","price":"99999.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"update
+2026-03-28 17:33:25 | INFO     | orders:83 | Order placed successfully | orderId=13002025185 | status=NEW | executedQty=0.0
+2026-03-28 17:34:49 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:34:49 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:35:20 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:35:20 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.002, 'price': 999.0, 'stopPrice': 200.0, 'timeInForce': 'GTC'}
+2026-03-28 17:35:20 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.002, 'price': 999.0, 'stopPrice': 200.0, 'timeInForce': 'GTC', 'timestamp': 1774699518533, 'recvWindow': 60000}
+2026-03-28 17:35:21 | DEBUG    | client:89 | Response | status=400 | body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-03-28 17:35:21 | ERROR    | client:106 | Binance API error | code=-4120 | msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 17:35:21 | ERROR    | orders:92 | Order failed | Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 17:38:35 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:38:35 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:39:12 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:39:12 | INFO     | orders:78 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 17:39:12 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774699750793, 'recvWindow': 60000}
+2026-03-28 17:39:13 | DEBUG    | client:89 | Response | status=400 | body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-03-28 17:39:13 | ERROR    | client:106 | Binance API error | code=-4120 | msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 17:39:13 | ERROR    | orders:92 | Order failed | Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-03-28 17:40:36 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:40:36 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:41:09 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:41:09 | INFO     | orders:157 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 17:41:09 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774699867809, 'recvWindow': 60000}
+2026-03-28 17:41:11 | DEBUG    | client:89 | Response | status=400 | body={"code":-1102,"msg":"Mandatory parameter 'algotype' was not sent, was empty/null, or malformed."}
+2026-03-28 17:41:11 | ERROR    | client:106 | Binance API error | code=-1102 | msg=Mandatory parameter 'algotype' was not sent, was empty/null, or malformed.
+2026-03-28 17:41:11 | ERROR    | orders:170 | Order failed | Mandatory parameter 'algotype' was not sent, was empty/null, or malformed.
+2026-03-28 17:42:26 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:42:26 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:42:38 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:42:38 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:43:08 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:43:08 | INFO     | orders:158 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'algoType': 'TWAP', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 17:43:08 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'algoType': 'TWAP', 'quantity': 0.002, 'price': 84000.0, 'stopPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774699986783, 'recvWindow': 60000}
+2026-03-28 17:43:09 | DEBUG    | client:89 | Response | status=400 | body={"code":-4500,"msg":"Invalid algoType."}
+2026-03-28 17:43:09 | ERROR    | client:106 | Binance API error | code=-4500 | msg=Invalid algoType.
+2026-03-28 17:43:09 | ERROR    | orders:171 | Order failed | Invalid algoType.
+2026-03-28 17:58:37 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 17:58:37 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 17:59:18 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 17:59:18 | INFO     | orders:138 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 17:59:18 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774700956078, 'recvWindow': 60000}
+2026-03-28 17:59:19 | DEBUG    | client:89 | Response | status=400 | body={"code":-1102,"msg":"Mandatory parameter 'type' was not sent, was empty/null, or malformed."}
+2026-03-28 17:59:19 | ERROR    | client:106 | Binance API error | code=-1102 | msg=Mandatory parameter 'type' was not sent, was empty/null, or malformed.
+2026-03-28 17:59:19 | ERROR    | orders:151 | Order failed | Mandatory parameter 'type' was not sent, was empty/null, or malformed.
+2026-03-28 18:00:29 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 18:00:29 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 18:00:59 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 18:00:59 | INFO     | orders:139 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 18:00:59 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774701057796, 'recvWindow': 60000}
+2026-03-28 18:01:00 | DEBUG    | client:89 | Response | status=200 | body={"algoId":1000000036276211,"clientAlgoId":"VI8Xk4ypBARjPnynkO8y8y","algoType":"CONDITIONAL","orderType":"STOP","symbol":"BTCUSDT","side":"BUY","positionSide":"BOTH","timeInForce":"GTC","quantity":"0.002","algoStatus":"NEW","triggerPrice":"85000.00","price":"84000.00","icebergQuantity":null,"selfTradePreventionMode":"EXPIRE_MAKER","workingType":"CONTRACT_PRICE","priceMatch":"NONE","closePosition":false,"priceProtect":false,"reduceOnly":false,"createTime":1774701057477,"updateTime":1774701057489,"
+2026-03-28 18:01:00 | INFO     | orders:144 | Order placed successfully | orderId=None | status=None | executedQty=None
+2026-03-28 18:24:38 | DEBUG    | logging_config:41 | Logger initialised. Log file: C:\Users\adina\Desktop\trading_bot\logs\trading_bot_20260328.log
+2026-03-28 18:24:38 | INFO     | cli:269 | CLI started | interactive=True
+2026-03-28 18:29:22 | DEBUG    | client:69 | BinanceClient initialised. Base URL: https://demo-fapi.binance.com
+2026-03-28 18:29:22 | INFO     | orders:139 | Placing order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC'}
+2026-03-28 18:29:22 | DEBUG    | client:136 | POST https://demo-fapi.binance.com/fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'orderType': 'STOP', 'algoType': 'CONDITIONAL', 'quantity': 0.002, 'price': 84000.0, 'triggerPrice': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1774702760090, 'recvWindow': 60000}
+2026-03-28 18:29:23 | DEBUG    | client:89 | Response | status=200 | body={"algoId":1000000036291774,"clientAlgoId":"9JPbNwQT9X2TfEBOKM9bIg","algoType":"CONDITIONAL","orderType":"STOP","symbol":"BTCUSDT","side":"BUY","positionSide":"BOTH","timeInForce":"GTC","quantity":"0.002","algoStatus":"NEW","triggerPrice":"85000.00","price":"84000.00","icebergQuantity":null,"selfTradePreventionMode":"EXPIRE_MAKER","workingType":"CONTRACT_PRICE","priceMatch":"NONE","closePosition":false,"priceProtect":false,"reduceOnly":false,"createTime":1774702759784,"updateTime":1774702759788,"
+2026-03-28 18:29:23 | INFO     | orders:144 | Order placed successfully | orderId=1000000036291774 | status=PENDING | executedQty=None
